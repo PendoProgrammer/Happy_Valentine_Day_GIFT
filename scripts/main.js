@@ -219,3 +219,16 @@
   // }, 4000);
   // mp3.play()
 })(window)
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const music = document.getElementById("bgMusic");
+
+  function playMusic() {
+    music.play();
+    document.removeEventListener("click", playMusic);
+  }
+
+  document.addEventListener("click", playMusic);
+
+});
